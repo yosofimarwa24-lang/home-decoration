@@ -1,0 +1,135 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'B Nazanin', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #183630; 
+            color: #E3DAC9;
+            overflow-x: hidden;
+            width: 100%;
+        }
+        @keyframes cinematicReveal {
+            0% { opacity: 0; filter: blur(15px); transform: scale(1.05) translateY(20px); }
+            100% { opacity: 1; filter: blur(0); transform: scale(1) translateY(0); }
+        }
+        .site-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: rgba(24, 54, 48, 0.95);
+            border-bottom: 1px solid #E5C690;
+            animation: cinematicReveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+.logo {
+          width: 150px;
+          height: 150px;
+          font-size: 150px;
+        }
+        .nav-menu ul 
+        { display: flex; list-style: none; }
+        .nav-menu ul li 
+        { margin-left: 25px; }
+        .nav-menu ul li span {
+            color: #E3DAC9;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+        .nav-menu ul li span::after {
+            content: ''; 
+            position: absolute; 
+            bottom: 0; 
+            right: 0; 
+            width: 0; 
+            height: 2px; 
+            background-color: #E5C690;
+            transition: width 0.3s ease;
+        }
+        .nav-menu ul li span:hover::after, 
+        .nav-menu ul li span.active::after { 
+            width: 100%; 
+        }
+        .nav-menu ul li span:hover, 
+        .nav-menu ul li span.active { 
+            color: #E5C690; 
+        }
+        .main-container {
+            
+            max-width: 1400px;
+            margin: 0 auto;
+            animation: cinematicReveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            width: 100%;
+            gap: 10px;
+        }
+        .page-title { text-align: center; margin-bottom: 50px; }
+        .page-title h2 { color: #E5C690; font-size: 30px; margin-bottom: 8px; }
+        .page-title p { opacity: 0.7; font-size: 14px; }
+        .page-section {
+            display: grid;
+            width: 100%; 
+        }
+        .page-section.active-page {
+            display: block;
+            animation: cinematicReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+        }
+        .products-grid-four {
+            display: flex;
+            max-width: 1000px;
+            margin: 0 auto;
+            gap: 20px;
+        }
+        .product-card {
+            background-color: #122924;
+            border: 1px solid rgba(229, 198, 144, 0.15);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s, box-shadow 0.4s;
+            cursor: pointer;
+            width: 100%;
+            height: 500px;
+        }
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #E5C690;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5), 0 0 15px rgba(229, 198, 144, 0.2);
+        }
+        .product-img-box {
+            width: 100%;
+            height: 240px;
+            background-color: #1a3a33;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgba(227, 218, 201, 0.4);
+            font-size: 14px;
+            border-bottom: 1px solid rgba(229, 198, 144, 0.1);
+            transition: background-color 0.4s;
+        }
+        .product-card:hover .product-img-box { background-color: #1e443c; }
+
+        .product-info { padding: 20px; text-align: center; }
+        .product-info h3 { color: #E5C690; font-size: 16px; margin-bottom: 100px; transition: color 0.3s;margin-top: 30px; }
+        .product-card:hover .product-info h3 { color: #E5C690;font-size: 16px; margin-bottom: 10px; transition: color 0.3s; }
+        .product-info .price { color: #E5C690; font-weight: bold; font-size: 15px; }
+.link a{
+    color: #E5C690;
+    text-decoration: none;
+    font-size: 25px;
+}
+.link a:hover
+{
+    color: azure;
+}
+.image{
+    width: 100%;
+    height: 100%;
+}

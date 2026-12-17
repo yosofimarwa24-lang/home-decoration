@@ -1,0 +1,187 @@
+       * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'B Nazanin', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #183630; 
+            color: #E3DAC9; 
+        }
+        .site-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1px 8%;
+            background-color: rgba(24, 54, 48, 0.95);
+            border-bottom: 1px solid #E5C690;
+        }
+        .logo {
+          width: 150px;
+          height: 150px;
+          font-size: 150px;
+        }
+        .nav-menu ul {
+            display: flex;
+            list-style: none;
+        }
+        .nav-menu ul li {
+            margin-right: 25px;
+        }
+        .nav-menu ul li a {
+            color: #E3DAC9;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        .nav-menu ul li a:hover, .nav-menu ul li a.active {
+            color: #E5C690;
+        }
+        .gallery-container {
+            padding: 60px 8%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .gallery-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .gallery-title h2 {
+            color: #E5C690;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .gallery-title p {
+            color: #E3DAC9;
+            opacity: 0.7;
+            font-size: 14px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .furniture-card {
+            background-color: #122924;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            border: 1px solid rgba(229, 198, 144, 0.1);
+        }
+        .card-image-box {
+            position: relative;
+            width: 100%;
+            height: 380px;
+            overflow: hidden;
+        }
+        .card-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .card-overlay {
+            position: absolute;
+            bottom: -100%;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(24, 54, 48, 0.95) 70%, rgba(24, 54, 48, 0.4));
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+            text-align: center;
+            transition: bottom 0.4s ease;
+        }
+        .card-overlay h3 {
+            color: #E5C690;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .card-overlay p {
+            color: #E3DAC9;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        .view-btn {
+            background-color: transparent;
+            color: #E5C690;
+            border: 1px solid #E5C690;
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .view-btn:hover {
+            background-color: #E5C690;
+            color: #183630;
+        }
+        .furniture-card:hover img {
+            transform: scale(1.1);
+        }
+        .furniture-card:hover .card-overlay {
+            bottom: 0; 
+        }
+        .site-footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid rgba(229, 198, 144, 0.2);
+            margin-top: 50px;
+        }
+        .site-footer p {
+            color: #E3DAC9;
+            font-size: 14px;
+            opacity: 0.6;
+        }
+body {
+    perspective: 1200px;
+}
+@keyframes luxury3DReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(60px) rotateX(-20px) scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) rotateX(0) scale(1);
+    }
+}
+main, .main-container, .gallery-container {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+.gallery-grid > *:nth-child(1), .team-grid > *:nth-child(1) {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    animation-delay: 0.1s;
+    opacity: 0;
+}
+.gallery-grid > *:nth-child(2), .team-grid > *:nth-child(2) {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    animation-delay: 0.25s;
+    opacity: 0;
+}
+.gallery-grid > *:nth-child(3), .team-grid > *:nth-child(3) {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    animation-delay: 0.4s;
+    opacity: 0;
+}
+.gallery-grid > *:nth-child(4), .team-grid > *:nth-child(4) {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    animation-delay: 0.55s;
+    opacity: 0;
+}
+.gallery-grid > *:nth-child(5), .team-grid > *:nth-child(5) {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    animation-delay: 0.7s;
+    opacity: 0;
+}
+.gallery-grid > *:nth-child(6), .team-grid > *:nth-child(6) {
+    animation: luxury3DReveal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    animation-delay: 0.85s;
+    opacity: 0;
+}
